@@ -5,8 +5,7 @@ setup(
     version="1.0.0",
     description="AI-Powered IoT Intrusion Detection System with Adversarial Robustness Testing",
     author="Muhammad Amar Sohail",
-    author_email="amarsohail838@gmail.com",
-    url="https://github.com/amarsohail/iot-adversarial-ids",
+    url="https://github.com/digitalinnovator/ai-robust-iot-ids",
     packages=find_packages(),
     python_requires=">=3.9",
     install_requires=[
